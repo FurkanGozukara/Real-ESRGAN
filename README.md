@@ -1,3 +1,74 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Real-ESRGAN: AI Image and Video Upscaler, x4plus and Anime
+
+**The well known 4x upscaler by xinntao for photos, anime and video. SECourses Upscaler Pro installs this repository and downloads its x4plus models for you.**
+
+<a href="https://www.patreon.com/posts/150202809"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses Upscaler Pro: SeedVR2 &amp; FlashVSR+ Video and Image Upscaler"></a>
+<a href="https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=mZ37pzoRrsI"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://www.patreon.com/posts/150202809)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)
+
+Real-ESRGAN restores and enlarges low quality pictures and videos. The project by xinntao was trained only on synthetic damage such as blur, compression and noise, and it has separate models for general photos and for anime.
+
+SECourses Upscaler Pro lists this repository in its requirements and offers RealESRGAN_x4plus and the anime 6B model among its GAN image upscalers. In the same app you can compare them with SeedVR2 and other newer engines.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=mZ37pzoRrsI"><img src="https://img.youtube.com/vi/mZ37pzoRrsI/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 7: Upscaling, Restoration &amp; Professional Delivery in ComfyUI"></a><br><a href="https://www.youtube.com/watch?v=mZ37pzoRrsI"><b>Generative AI Full Course - Lecture 7: Upscaling, Restoration &amp; Professional Delivery in ComfyUI</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-7-facedetailer-max-size-512-vs-1024/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.youtube.com/vi/B9vpgY5p-3o/maxresdefault.jpg" width="100%" alt="The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes"></a><br><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><b>The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes</b></a><br><a href="https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=bPWsg8DREiM"><img src="https://img.youtube.com/vi/bPWsg8DREiM/maxresdefault.jpg" width="100%" alt="The Best Open-Source Upscale Right Now? SeedVR2 and FlashVSR+ in Upscaler Pro V1.0"></a><br><a href="https://www.youtube.com/watch?v=bPWsg8DREiM"><b>The Best Open-Source Upscale Right Now? SeedVR2 and FlashVSR+ in Upscaler Pro V1.0</b></a><br><a href="https://furkangozukara.com/videos/seedvr2-and-flashvsr-studio-level-image-and-video-upscaler-pro/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/): SECourses Upscaler Pro turns low-resolution videos and images into sharp 1080p, 2K and 4K results with nine AI engines in one standalone app.
+- [Best Local AI Image Upscaler: SeedVR2, SUPIR, Upscayl Tested](https://furkangozukara.com/guides/best-ai-image-upscaler-local/): Two photos and two screenshots on one RTX 5090: SeedVR2 kept photos closest, UltraSharpV2 every letter, Upscayl is the easy app. Free steps, times, VRAM.
+- [AI Video & Image Upscaling Tutorials: SeedVR2, FlashVSR+, RelayVSR, SUPIR](https://furkangozukara.com/playlists/video-and-image-upscalers/): Upscale blurry, low-resolution videos and photos to sharp 4K with local AI upscalers on your own GPU.
+- [Image and Video Upscaling and Restoration](https://furkangozukara.com/topics/upscaling/): SECourses Upscaler Pro (SeedVR2, FlashVSR+), SUPIR, AuraSR, CodeFormer, ResShift and video frame interpolation, with installers, comparisons and tutorials.
+- [AI Video Upscaling & Enhancement 2027: Videos & Photos to 4K](https://furkangozukara.com/courses/ai-video-upscaling-and-enhancement-2027-videos-and-photos-to-4k/): AI video enhancer for video editing & videography: enhance video quality, super resolution, 60 fps, DLSS.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SUPIR 1-Click Installer for Windows, Linux, Cloud & Free Kaggle](https://www.patreon.com/posts/99176057)**: SUPIR upscales and restores images better than Magnific, for example a 3x upscale from 1024 to 3072 px with face restore, and now supports up to 4 LoRAs. ([guide](https://furkangozukara.com/apps/supir-1-click-installer-for-windows-linux-cloud-free-kaggle/))
+- **[SECourses Upscaler Pro Tutorial: FlashVSR+ & SeedVR2.5 vs Topaz AI](https://www.patreon.com/posts/151588102)**: SECourses Upscaler Pro beats Topaz AI by far in side-by-side video tests, using specialized FlashVSR+ and SeedVR2.5 on local GPUs with as little as 8 GB VRAM. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-tutorial-flashvsr-seedvr2-5-vs-topaz-ai/))
+- **[Video and Image Comparison Slider Apps With Batch Upload and Zoom](https://www.patreon.com/posts/133935178)**: Comparison slider apps for videos and images with batch upload and live change; extremely lightweight, run locally and need only Git to install. ([guide](https://furkangozukara.com/apps/video-and-image-comparison-slider-apps-with-batch-upload-and-zoom/))
+
+## ❓ Questions and answers
+
+**How do I run Real-ESRGAN on Windows with an interface?**
+
+Install [SECourses Upscaler Pro](https://www.patreon.com/posts/150202809) with its 1-click installer. The Image GAN tab upscales single pictures and whole folders with Real-ESRGAN and similar models.
+
+**Is Real-ESRGAN or SeedVR2 better?**
+
+Real-ESRGAN is the lighter and older of the two and can change small text. The [image upscaler guide](https://furkangozukara.com/guides/best-ai-image-upscaler-local/) compares newer models.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <p align="center">
   <img src="assets/realesrgan_logo.png" height=120>
 </p>
